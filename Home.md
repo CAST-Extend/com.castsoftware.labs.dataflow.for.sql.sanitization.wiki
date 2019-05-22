@@ -101,14 +101,12 @@ TOBE
 ...    
 
 
-2) Check that the search **Process flaw 18 of 20 : Hard-coded Credentials** has couple of entrypoints (the number of calls to DBCP lib target methods (setUser, setPassword, getConnection). This is the number of flaw searches.     
-**`Tested= 0 entrypoints, Found= 0 flaws`**     would be the sign that either the application does not use any DBCP lib directly, or that the blackbox did not apply correctly.
 
 
 <a name="expect"></a>
 # What results can you expect?
 
-For JEE applications using JDBC, JPA or Hibernate parameter binding, SQL injection' false positives will be removed, given more accurate results.
+For JEE applications using JDBC, JPA or Hibernate parameter binding, SQL injection' false positives will be removed, giving more accurate results.
 
 <a name="rules"></a>
 ## List of quality rules
@@ -134,7 +132,7 @@ none
 
 
 ## Version 2.2.0 Release Notes
-* 
+* Next release
 
 
 
