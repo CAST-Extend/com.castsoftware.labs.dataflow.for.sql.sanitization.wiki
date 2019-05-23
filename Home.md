@@ -51,7 +51,14 @@ When a violation for the rule **Avoid SQL injection vulnerabilities** show a flo
 | Hibernate 3+             | org.hibernate.CollectionFilterImpl        | not yet |   
 | Hibernate 3+             | org.hibernate.QueryImpl                   | not yet |    
 | Hibernate 3+             | org.hibernate.SQLQueryImpl                | not yet |  
-
+| Spring JDBC              | org.springframework.jdbc.core.JdbcTemplate                           | not yet |  
+| Spring JDBC              | org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate  | not yet |  
+| Spring JPA               | org.springframework.jpa   class TBD                                  | not yet |  
+| Spring Data JPA          | org.springframework.data.repository.query.Param         | not yet |  
+| mySQL                    | com.mysql.cj.xdevapi.Statement                          | not yet |
+| MyBatis                  | XML - using tag `bind name="pattern"` and  #pattern     | not yet |
+| .NET provider for SQL Server   | System.Data.SqlClient.SqlCommand                     | not yet |
+| .NET provider for OLE DB       | System.Data.OleDb.OleDbCommand                       | not yet |
 
 
 and more to come as soon as reported by observation in the field and systematic researches
