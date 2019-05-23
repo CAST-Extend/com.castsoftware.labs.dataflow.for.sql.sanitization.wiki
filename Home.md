@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RNs)
 
 <a name="introduction"></a>
 # Introduction 
@@ -134,6 +135,7 @@ none
 
 - methods using generics parameter are not yet defined.    
 
+<a name="RNs"></a>
 ## Release Notes
 
 ## Version 2.1.0 Release Notes
