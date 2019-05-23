@@ -129,8 +129,10 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication
-*  Defines 90 sanitization methods for 4 classes
+* Defines 90 sanitization methods for 4 classes
 
+## Version 2.1.1 Release Notes
+* PDF documentation added to the extension
 
 ## Version 2.2.0 Release Notes
 * Next release
