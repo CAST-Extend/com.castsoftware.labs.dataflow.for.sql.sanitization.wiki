@@ -54,8 +54,7 @@ When a violation for the rule **Avoid SQL injection vulnerabilities** show a flo
 | Hibernate 3+             | org.hibernate.QueryImpl                   | not yet |    
 | Hibernate 3+             | org.hibernate.SQLQueryImpl                | not yet |  
 | Spring JDBC              | org.springframework.jdbc.core.JdbcTemplate                           | not yet |  
-| Spring JDBC              | org.springframework.jdbc.core.namedparam     
-class NamedParameterJdbcTemplate  | not yet |  
+| Spring JDBC              | org.springframework.jdbc.core.namedparam class NamedParameterJdbcTemplate  | not yet |  
 | Spring JPA               | org.springframework.jpa   class TBD                                  | not yet |  
 | Spring Data JPA          | org.springframework.data.repository.query.Param         | not yet |  
 | mySQL                    | com.mysql.cj.xdevapi.Statement                          | not yet |
