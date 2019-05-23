@@ -97,10 +97,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 **SecurityAnalyzer.log**     
 1) Check that the custom blackbox named **`sql.sanitization_addon_2.1.0`** (version will vary) has been loaded correctly as follow:              
 
-TOBE      
-...    
+2019-05-23 02:29:49,611 INFO  CastIL.Application AddBlackbox **Adding blackbox** C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.labs.dataflow.for.sql.sanitization.2.1.0\configuration\blackboxes\sql.sanitization.blackbox.xml
+2019-05-23 02:29:49,613 INFO  CastIL.Blackboxes.BlackBoxHelper Validate **Validating sql.sanitization_addon_2.1.0**
 
-
+No other message is displayed when DataflowRunner loads such blackbox file defining sanitization methods.     
 
 
 <a name="expect"></a>
