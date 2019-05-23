@@ -32,24 +32,24 @@ When your JEE application uses DBC, JPA or Hibernate parameter binding, and you 
 
 How can one notice such a configuration is required ?
 * In the Dashboard, at the end of the analysis      
-When a violation for the rule **Avoid SQL injection vulnerabilities** show a flow stack comprising parameter binding statements for all tainted input.    
+When a violation for the rule **Avoid SQL injection vulnerabilities** shows a flow stack comprising parameter binding statements for all tainted input.    
 These methods are usually named `setString, setInt, setLong, setDate, setParameter, ...` and are called just before the SQL statement execution.     
 
 * In the SecurityAnalyzer log     
 For instance, the log could reveal parameter binding methods used by the application, but not defined.     
-The section to look for is starting withe the message:    
-2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**     
+The section to look for is starting with the message:    
+`2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**  `   
 
 Sample log records for a series of setXXX() methods not defined in default configuration (and defined in this extension) :    
-[classpath]java.sql.PreparedStatement.**setInt**([rt.jar]int,[rt.jar]int)
-[classpath]java.sql.PreparedStatement.**setBlob**([rt.jar]int,ref [classpath]java.sql.Blob)
-[classpath]java.sql.PreparedStatement.**setString**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.String)
-[classpath]java.sql.PreparedStatement.**setArray**([rt.jar]int,ref [classpath]java.sql.Array)
-[classpath]java.sql.PreparedStatement.**setNull**([rt.jar]int,[rt.jar]int)
-[classpath]java.sql.PreparedStatement.**setDate**([rt.jar]int,ref [classpath]java.sql.Date)
-[classpath]java.sql.PreparedStatement.**setObject**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.Object,[rt.jar]int)
-[classpath]java.sql.PreparedStatement.**setDouble**([rt.jar]int,[rt.jar]double)
-[classpath]java.sql.PreparedStatement.**setLong**([rt.jar]int,[rt.jar]long)
+`[classpath]java.sql.PreparedStatement.**setInt**([rt.jar]int,[rt.jar]int)`
+`[classpath]java.sql.PreparedStatement.**setBlob**([rt.jar]int,ref [classpath]java.sql.Blob)`
+`[classpath]java.sql.PreparedStatement.**setString**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.String)`
+`[classpath]java.sql.PreparedStatement.**setArray**([rt.jar]int,ref [classpath]java.sql.Array)`
+`[classpath]java.sql.PreparedStatement.**setNull**([rt.jar]int,[rt.jar]int)`
+`[classpath]java.sql.PreparedStatement.**setDate**([rt.jar]int,ref [classpath]java.sql.Date)`
+`[classpath]java.sql.PreparedStatement.**setObject**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.Object,[rt.jar]int)`
+`[classpath]java.sql.PreparedStatement.**setDouble**([rt.jar]int,[rt.jar]double)`
+`[classpath]java.sql.PreparedStatement.**setLong**([rt.jar]int,[rt.jar]long)`
 
 
 
