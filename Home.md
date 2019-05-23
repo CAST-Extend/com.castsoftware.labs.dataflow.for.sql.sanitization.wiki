@@ -31,7 +31,8 @@ When your JEE application uses DBC, JPA or Hibernate parameter binding, and you 
 
 
 How can one notice such a configuration is required ?
-When a violation for the rule **Avoid SQL injection vulnerabilities** show a flow stack comprising parameter binding statements for all tainted input. 
+When a violation for the rule **Avoid SQL injection vulnerabilities** show a flow stack comprising parameter binding statements for all tainted input.    
+These methods are usually named `setString, setInt, eetLong, setDate, setParameter, ...` and are called just before the SQL statement execution.     
   
 
 **List of supported libraries and classes** (partial support) for the last release :    
