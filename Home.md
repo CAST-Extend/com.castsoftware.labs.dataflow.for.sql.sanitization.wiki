@@ -24,7 +24,7 @@ This extension provides a blackbox file defining additional `sanitization method
 For background on parameter binding, see the included documentation `WwSEs-SanitizationandCo-howtoprotectfrominjectionflawsandhowtodefinetheminAIP-230519-1237-2.pdf` in **documentation** folder, which is also part of the [Dataflow SME kit](https://extend.castsoftware.com/V2/packages/com.castsoftware.labs.dataflow.sme.kit) documentation.     
 
 
-See also **OWASP SQL injection cheatsheet** : [Defense Option 1 = Prepared statements with parameterized queries](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md#defense-option-1-prepared-statements-with-parameterized-queries)
+See also **OWASP SQL injection prevention cheat sheet** : [Defense Option 1 = Prepared statements with parameterized queries](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md#defense-option-1-prepared-statements-with-parameterized-queries)
 <a name="situation"></a>
 # In what situation should you install this extension?
 When your JEE application uses DBC, JPA or Hibernate parameter binding, and you want to enable User input check Data flow analyzer with accurate results for the rule **Avoid SQL injection vulnerabilities**.
