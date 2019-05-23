@@ -19,7 +19,8 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional `sa methods` from several frameworks not covered by the standard configuration. 
+This extension provides a blackbox file defining additional `sanitization methods` corresponding to parameter binging for several persistence frameworks. This is an add-on to the standard configuration in order to enhance the accuracy of the results.     
+For background on parameter binding, see the included documentation `WwSEs-SanitizationandCo-howtoprotectfrominjectionflawsandhowtodefinetheminAIP-230519-1237-2.pdf` in **documentation** folder, which is also part of the [Dataflow SME kit](https://extend.castsoftware.com/V2/packages/com.castsoftware.labs.dataflow.sme.kit) documentation.     
 
 <a name="situation"></a>
 # In what situation should you install this extension?
