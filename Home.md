@@ -31,11 +31,11 @@ When your JEE application uses DBC, JPA or Hibernate parameter binding, and you 
 
 
 How can one notice such a configuration is required ?
-* In the Dashboard, at the end of the analysis
+* In the Dashboard, at the end of the analysis      
 When a violation for the rule **Avoid SQL injection vulnerabilities** show a flow stack comprising parameter binding statements for all tainted input.    
 These methods are usually named `setString, setInt, setLong, setDate, setParameter, ...` and are called just before the SQL statement execution.     
 
-* In the SecurityAnalyzer log
+* In the SecurityAnalyzer log     
 For instance, the log could reveal parameter binding methods used by the application, but not defined.     
 The section to look for is starting withe the message:    
 2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**     
