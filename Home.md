@@ -38,18 +38,18 @@ These methods are usually named `setString, setInt, setLong, setDate, setParamet
 * In the SecurityAnalyzer log     
 For instance, the log could reveal parameter binding methods used by the application, but not defined.     
 The section to look for is starting with the message:    
-`2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**  `   
+`2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**`   
 
 Sample log records for a series of setXXX() methods not defined in default configuration (and defined in this extension) :    
-`[classpath]java.sql.PreparedStatement.**setInt**([rt.jar]int,[rt.jar]int)`
-`[classpath]java.sql.PreparedStatement.**setBlob**([rt.jar]int,ref [classpath]java.sql.Blob)`
-`[classpath]java.sql.PreparedStatement.**setString**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.String)`
-`[classpath]java.sql.PreparedStatement.**setArray**([rt.jar]int,ref [classpath]java.sql.Array)`
-`[classpath]java.sql.PreparedStatement.**setNull**([rt.jar]int,[rt.jar]int)`
-`[classpath]java.sql.PreparedStatement.**setDate**([rt.jar]int,ref [classpath]java.sql.Date)`
-`[classpath]java.sql.PreparedStatement.**setObject**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.Object,[rt.jar]int)`
-`[classpath]java.sql.PreparedStatement.**setDouble**([rt.jar]int,[rt.jar]double)`
-`[classpath]java.sql.PreparedStatement.**setLong**([rt.jar]int,[rt.jar]long)`
+[classpath]java.sql.PreparedStatement.**setInt**([rt.jar]int,[rt.jar]int)
+[classpath]java.sql.PreparedStatement.**setBlob**([rt.jar]int,ref [classpath]java.sql.Blob)
+[classpath]java.sql.PreparedStatement.**setString**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.String)
+[classpath]java.sql.PreparedStatement.**setArray**([rt.jar]int,ref [classpath]java.sql.Array)
+[classpath]java.sql.PreparedStatement.**setNull**([rt.jar]int,[rt.jar]int)
+[classpath]java.sql.PreparedStatement.**setDate**([rt.jar]int,ref [classpath]java.sql.Date)
+[classpath]java.sql.PreparedStatement.**setObject**([rt.jar]int,ref [ee.minimum-1.2.1]java.lang.Object,[rt.jar]int)
+[classpath]java.sql.PreparedStatement.**setDouble**([rt.jar]int,[rt.jar]double)
+[classpath]java.sql.PreparedStatement.**setLong**([rt.jar]int,[rt.jar]long)
 
 
 
@@ -61,7 +61,7 @@ Sample log records for a series of setXXX() methods not defined in default confi
 | JDBC                     | java.sql.CallableStatement                | not yet |
 | Hibernate 3+             | org.hibernate.Query                       | not yet |  
 | JPA                      | javax.persistence.TypedQuery              | not yet |  
-| JPA                      | javax.persistence.Query              | not yet |  
+| JPA                      | javax.persistence.Query                   | not yet |  
 
 
 **Upside** (not yet implemented)
