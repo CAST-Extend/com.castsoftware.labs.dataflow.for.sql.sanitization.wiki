@@ -41,26 +41,27 @@ These methods are usually named `setString, setInt, eetLong, setDate, setParamet
 | -------------------------|:----------------------------------------- |:----------------------- |
 | JDBC                     | java.sql.PreparedStatement                | not yet |
 | JDBC                     | java.sql.CallableStatement                | not yet |
-| JPA                      | javax.persistence.TypedQuery              | not yet |     
-| Hibernate 3+             | org.hibernate.Query                       | not yet |   
+| Hibernate 3+             | org.hibernate.Query                       | not yet |  
+| JPA                      | javax.persistence.TypedQuery              | not yet |  
+| JPA                      | javax.persistence.Query              | not yet |  
 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| Hibernate 1.x and 2.x    |net.sf.hibernate.Query                     | not yet |     
+| Hibernate 1.x and 2.x    | net.sf.hibernate.Query                    | not yet |     
 | Hibernate 3+             | org.hibernate.SQLQuery                    | not yet |   
 | Hibernate 3+             | org.hibernate.AbstractQueryImpl           | not yet |   
 | Hibernate 3+             | org.hibernate.CollectionFilterImpl        | not yet |   
 | Hibernate 3+             | org.hibernate.QueryImpl                   | not yet |    
 | Hibernate 3+             | org.hibernate.SQLQueryImpl                | not yet |  
-| Spring JDBC              | org.springframework.jdbc.core.JdbcTemplate                           | not yet |  
+| Spring JDBC              | org.springframework.jdbc.core.JdbcTemplate                                 | not yet |  
 | Spring JDBC              | org.springframework.jdbc.core.namedparam class NamedParameterJdbcTemplate  | not yet |  
-| Spring JPA               | org.springframework.jpa   class TBD                                  | not yet |  
-| Spring Data JPA          | org.springframework.data.repository.query.Param         | not yet |  
-| mySQL                    | com.mysql.cj.xdevapi.Statement                          | not yet |
-| MyBatis                  | XML - using tag `bind name="pattern"` and  #pattern     | not yet |
+| Spring JPA               | org.springframework.jpa   class TBD                                        | not yet |  
+| Spring Data JPA          | org.springframework.data.repository.query.Param            | not yet |  
+| mySQL                    | com.mysql.cj.xdevapi.Statement                             | not yet |
+| MyBatis                  | XML - using tag `bind name="pattern"` and  #pattern        | not yet |
 | .NET provider for SQL Server   | System.Data.SqlClient.SqlCommand                     | not yet |
 | .NET provider for OLE DB       | System.Data.OleDb.OleDbCommand                       | not yet |
 
@@ -141,7 +142,7 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication
-* Defines 90 sanitization methods for 4 classes
+* Defines as sanitization **90 methods** of **5 classes** for 3 persistence frameworks (JDBC, JPA, Hibernate)
 
 ## Version 2.1.1 Release Notes
 * PDF documentation added to the extension
