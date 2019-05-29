@@ -64,6 +64,11 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | JDBC                     | java.sql.PreparedStatement                | not yet |
 | JDBC                     | java.sql.CallableStatement                | not yet |
 | Hibernate 3+             | org.hibernate.Query                       | not yet |  
+| Hibernate 3+             | org.hibernate.SQLQuery                    | not yet |   
+| Hibernate 3+             | org.hibernate.AbstractQueryImpl           | not yet |   
+| Hibernate 3+             | org.hibernate.CollectionFilterImpl        | not yet |   
+| Hibernate 3+             | org.hibernate.QueryImpl                   | not yet |    
+| Hibernate 3+             | org.hibernate.SQLQueryImpl                | not yet |  
 | JPA                      | javax.persistence.TypedQuery              | not yet |  
 | JPA                      | javax.persistence.Query                   | not yet |  
 
@@ -73,11 +78,6 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Hibernate 1.x and 2.x    | net.sf.hibernate.Query                    | not yet |     
-| Hibernate 3+             | org.hibernate.SQLQuery                    | not yet |   
-| Hibernate 3+             | org.hibernate.AbstractQueryImpl           | not yet |   
-| Hibernate 3+             | org.hibernate.CollectionFilterImpl        | not yet |   
-| Hibernate 3+             | org.hibernate.QueryImpl                   | not yet |    
-| Hibernate 3+             | org.hibernate.SQLQueryImpl                | not yet |  
 | Spring JDBC              | org.springframework.jdbc.core.JdbcTemplate                                 | not yet |  
 | Spring JDBC              | org.springframework.jdbc.core.namedparam class NamedParameterJdbcTemplate  | not yet |  
 | Spring JPA               | org.springframework.jpa   class TBD                                        | not yet |  
@@ -170,6 +170,9 @@ none
 * PDF documentation added to the extension
 
 ## Version 2.2.0 Release Notes
+* Added 5 classes for Hibernate 3+ : org.hibernate.SQLQuery, org.hibernate.AbstractQueryImpl, org.hibernate.CollectionFilterImpl, org.hibernate.QueryImpl, org.hibernate.SQLQueryImpl 
+
+## Version 2.3.0 Release Notes
 * Next release
 
 
