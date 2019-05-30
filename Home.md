@@ -84,8 +84,11 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | Spring Data JPA          | org.springframework.data.repository.query.Param            | not yet |  
 | mySQL                    | com.mysql.cj.xdevapi.Statement                             | not yet |
 | MyBatis                  | XML - using tag `bind name="pattern"` and  #pattern        | not yet |
-| .NET provider for SQL Server   | System.Data.SqlClient.SqlCommand                     | not yet |
-| .NET provider for OLE DB       | System.Data.OleDb.OleDbCommand                       | not yet |
+| .NET provider for ODBC           | System.Data.Odbc.OdbcCommand                       | not yet |
+| .NET provider for basic provider | System.Data.Common.DbCommand                       | not yet |
+| .NET provider for Oracle provider| System.Data.OracleClient.SqlCommand (Obsolete API) | not yet |
+| .NET provider for SQL Server     | System.Data.SqlClient.SqlCommand                   | not yet |
+| .NET provider for OLE DB         | System.Data.OleDb.OleDbCommand                     | not yet |
 
 
 and more to come as soon as reported by observation in the field and systematic researches
