@@ -22,6 +22,7 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction 
 This extension provides a blackbox file defining additional `sanitization methods` corresponding to parameter binding for several persistence frameworks (JDBC, JPA, Hibernate,...). This is an add-on to the standard configuration in order to enhance the accuracy of the results.     
 For background on parameter binding, see the included documentation `WwSEs-SanitizationandCo-howtoprotectfrominjectionflawsandhowtodefinetheminAIP-230519-1237-2.pdf` in **documentation** folder, which is also part of the [Dataflow SME kit](https://extend.castsoftware.com/V2/packages/com.castsoftware.labs.dataflow.sme.kit) documentation.     
+Note :  date suffix (initial was `230519-1237-2`) will vary, as the document get updated.    
 
 
 See also **OWASP SQL injection prevention cheat sheet** : [Defense Option 1 = Prepared statements with parameterized queries](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md#defense-option-1-prepared-statements-with-parameterized-queries)
@@ -176,7 +177,5 @@ none
 * Added 5 classes for Hibernate 3+ : org.hibernate.SQLQuery, org.hibernate.AbstractQueryImpl, org.hibernate.CollectionFilterImpl, org.hibernate.QueryImpl, org.hibernate.SQLQueryImpl 
 
 ## Version 2.3.0 Release Notes
-* Next release
-
-
-
+* PDF documentation updated (located in \com.castsoftware.labs.dataflow.for.sql.sanitization\documentation)
+* Added X classes for Spring JDBC Template : xxxxxxxxxxx
