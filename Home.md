@@ -62,16 +62,16 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| JDBC                     | java.sql.PreparedStatement                | not yet |
-| JDBC                     | java.sql.CallableStatement                | not yet |
-| Hibernate 3+             | org.hibernate.Query                       | not yet |  
-| Hibernate 3+             | org.hibernate.SQLQuery                    | not yet |   
-| Hibernate 3+             | org.hibernate.AbstractQueryImpl           | not yet |   
-| Hibernate 3+             | org.hibernate.CollectionFilterImpl        | not yet |   
-| Hibernate 3+             | org.hibernate.QueryImpl                   | not yet |    
-| Hibernate 3+             | org.hibernate.SQLQueryImpl                | not yet |  
-| JPA                      | javax.persistence.TypedQuery              | not yet |  
-| JPA                      | javax.persistence.Query                   | not yet |  
+| JDBC                     | java.sql.PreparedStatement                | expected in 8.3.15 |
+| JDBC                     | java.sql.CallableStatement                | expected in 8.3.15 |
+| Hibernate 3+             | org.hibernate.Query                       | expected in 8.3.15 |  
+| Hibernate 3+             | org.hibernate.SQLQuery                    | expected in 8.3.15 |   
+| Hibernate 3+             | org.hibernate.AbstractQueryImpl           | expected in 8.3.15 |   
+| Hibernate 3+             | org.hibernate.CollectionFilterImpl        | expected in 8.3.15 |   
+| Hibernate 3+             | org.hibernate.QueryImpl                   | expected in 8.3.15 |    
+| Hibernate 3+             | org.hibernate.SQLQueryImpl                | expected in 8.3.15 |  
+| JPA                      | javax.persistence.TypedQuery              | expected in 8.3.15 |  
+| JPA                      | javax.persistence.Query                   | expected in 8.3.15 |  
 
 
 **Upside** (not yet implemented)
