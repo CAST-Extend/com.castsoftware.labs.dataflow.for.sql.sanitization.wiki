@@ -90,6 +90,9 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | .NET provider for Oracle provider| System.Data.OracleClient.SqlCommand (Obsolete API) | not yet |
 | .NET provider for SQL Server     | System.Data.SqlClient.SqlCommand                   | not yet |
 | .NET provider for OLE DB         | System.Data.OleDb.OleDbCommand                     | not yet |
+| Oracle Database JDBC driver | interface oracle.jdbc.OraclePreparedStatement (62 methods setXXX)   | not yet |
+| Oracle Database JDBC driver | interface oracle.jdbc.OracleCallableStatement (62 methods setXXX)   | not yet |
+
 
 
 and more to come as soon as reported by observation in the field and systematic researches
