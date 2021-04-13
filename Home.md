@@ -91,6 +91,9 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | .NET provider for OLE DB         | System.Data.OleDb.OleDbCommand                     | not yet |
 | Oracle Database JDBC driver | interface oracle.jdbc.OraclePreparedStatement (62 methods setXXX)   | not yet |
 | Oracle Database JDBC driver | interface oracle.jdbc.OracleCallableStatement (62 methods setXXX)   | not yet |
+| IBM Db2 JDBC driver | com.ibm.db2.jcc.DB2PreparedStatement (X methods setJccXXX)   | not yet |
+| IBM Db2 JDBC driver | com.ibm.db2.jcc.DB2CallableStatement (X methods setJccXXX)   | not yet |
+
 
 
 
