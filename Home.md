@@ -182,10 +182,9 @@ none
 * Added 5 classes for Hibernate 3+ : org.hibernate.SQLQuery, org.hibernate.AbstractQueryImpl, org.hibernate.CollectionFilterImpl, org.hibernate.QueryImpl, org.hibernate.SQLQueryImpl 
 
 ## Version 2.3.0 Release Notes
-* Made the sanitization definition restricted to SQL injection flaw search    
+* Made the sanitization definition restricted to SQL injection flaw searches (the 3 QRs are covered: native, persisted and through API)    
 * PDF documentation updated (located in \com.castsoftware.labs.dataflow.for.sql.sanitization\documentation)
 * PPT training module added (located in \com.castsoftware.labs.dataflow.for.sql.sanitization\documentation)
 
 Upside (future version):
-* duplicate the blackbox file for 2 other SQLi quality rules (persisted and through API).  
 * Added X classes for Spring JDBC Template : xxxxxxxxxxx  
