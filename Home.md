@@ -80,6 +80,7 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Hibernate 1.x and 2.x    | net.sf.hibernate.Query                    | not yet |     
 | Spring JDBC              | org.springframework.jdbc.core.namedparam class NamedParameterJdbcTemplate  | not yet |  
+| Spring JDBC              | org.springframework.jdbc.core.PreparedStatementSetter                      | not yet |  
 | Spring JPA               | org.springframework.jpa   class TBD                                        | not yet |  
 | Spring Data JPA          | org.springframework.data.repository.query.Param            | not yet |  
 | mySQL                    | com.mysql.cj.xdevapi.Statement                             | not yet |
