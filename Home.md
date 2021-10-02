@@ -187,5 +187,9 @@ none
 * PDF documentation updated (located in \com.castsoftware.labs.dataflow.for.sql.sanitization\documentation)
 * PPT training module added (located in \com.castsoftware.labs.dataflow.for.sql.sanitization\documentation)
 
+## Version 2.4.0 Release Notes
+* Added 1 signature for new class System.Data.SqlClient.SqlParameterCollection (.NET Data Provider for SQL Server)   
+* Splitted the existing definitions in 2 chunks, one is not loaded by default, because it is already promoted in AIP since 8.3.15.  
+
 Upside (future version):
 * Added X classes for Spring JDBC Template : xxxxxxxxxxx  
