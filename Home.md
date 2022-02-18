@@ -74,10 +74,12 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | JPA                      | javax.persistence.Query                   | 8.3.15 |  
 | Spring JDBC              | org.springframework.jdbc.core.JdbcTemplate (partial) | not yet |  
 
-**Upside** (not yet implemented)
+**Upside** (not yet implemented in this extension)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
+| Oracle Database JDBC driver | interface oracle.jdbc.OraclePreparedStatement (62 methods setXXX)   | 8.3.42 |
+| Oracle Database JDBC driver | interface oracle.jdbc.OracleCallableStatement (62 methods setXXX)   | 8.3.42 |
 | Hibernate 1.x and 2.x    | net.sf.hibernate.Query                    | not yet |     
 | Spring JDBC              | org.springframework.jdbc.core.namedparam class NamedParameterJdbcTemplate  | not yet |  
 | Spring JDBC              | org.springframework.jdbc.core.PreparedStatementSetter                      | not yet |  
@@ -90,8 +92,6 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | .NET provider for Oracle provider| System.Data.OracleClient.SqlCommand (Obsolete API) | not yet |
 | .NET provider for SQL Server     | System.Data.SqlClient.SqlCommand                   | not yet |
 | .NET provider for OLE DB         | System.Data.OleDb.OleDbCommand                     | not yet |
-| Oracle Database JDBC driver | interface oracle.jdbc.OraclePreparedStatement (62 methods setXXX)   | not yet |
-| Oracle Database JDBC driver | interface oracle.jdbc.OracleCallableStatement (62 methods setXXX)   | not yet |
 | IBM Db2 JDBC driver | com.ibm.db2.jcc.DB2PreparedStatement (X methods setJccXXX)   | not yet |
 | IBM Db2 JDBC driver | com.ibm.db2.jcc.DB2CallableStatement (X methods setJccXXX)   | not yet |
 
