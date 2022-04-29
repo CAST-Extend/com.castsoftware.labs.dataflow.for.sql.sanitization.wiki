@@ -94,9 +94,7 @@ Only vetted persistence libraries are candidates to be defined as valid sanitiza
 | .NET provider for OLE DB         | System.Data.OleDb.OleDbCommand                     | not yet |
 | IBM Db2 JDBC driver | com.ibm.db2.jcc.DB2PreparedStatement (X methods setJccXXX)   | not yet |
 | IBM Db2 JDBC driver | com.ibm.db2.jcc.DB2CallableStatement (X methods setJccXXX)   | not yet |
-
-
-
+| SQLite JDBC driver | org.sqlite.jdbc4.JDBC3PreparedStatement / JDBC4PreparedStatement (X methods setXXX)   | not yet |
 
 and more to come as soon as reported by observation in the field and systematic researches
 
